@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Страна — контур и столица</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="sidebar">
+    <h1>Выберите страну</h1>
+    <select id="countrySelect"></select>
+    <button id="showBtn">Показать на карте</button>
+    <div id="info">
+      <div id="countryName"></div>
+      <div id="capital"></div>
+      <div id="note">Источник контуров: datasets/geo-countries (CDN). Требуется подключение к интернету.</div>
+    </div>
+  </div>
+  <div id="map">
+    <svg id="svgMap" viewBox="-200 -100 400 200" preserveAspectRatio="xMidYMid meet">
+      <rect x="-200" y="-100" width="400" height="200" fill="#e6f0ff"></rect>
+      <g id="worldBase"></g>
+      <g id="highlight"></g>
+      <g id="markers"></g>
+    </svg>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
